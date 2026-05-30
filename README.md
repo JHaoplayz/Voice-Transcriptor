@@ -44,6 +44,24 @@ pip install -r requirements.txt
 
 ## ▶️ Uso
 
+### Opción A — Interfaz gráfica (escritorio)
+
+```bash
+python app_gui.py
+```
+
+Abre una ventana donde puedes:
+- **📂 Elegir audio…** para transcribir un archivo concreto.
+- **▶ Vigilar carpeta** para que procese automáticamente todo lo que metas en `audios/`.
+- Ver la **lista de transcripciones** y leer el resumen + texto completo de cada una.
+
+La transcripción corre en segundo plano, así que la ventana no se congela.
+
+> En Linux, Tkinter a veces va aparte: `sudo apt install python3-tk`.
+> En Windows y macOS suele venir incluido con Python.
+
+### Opción B — Línea de comandos
+
 ```bash
 # Vigila la carpeta audios/ en tiempo real
 python main.py
@@ -103,7 +121,8 @@ SUMMARY_BACKEND=openai OPENAI_API_KEY=sk-... python main.py   # requiere: pip in
 
 ```
 Voice-Transcriptor/
-├── main.py            # Script principal: vigila la carpeta y orquesta todo
+├── app_gui.py         # Interfaz gráfica de escritorio (Tkinter)
+├── main.py            # Script de consola: vigila la carpeta y orquesta todo
 ├── transcriber.py     # Transcripción con faster-whisper
 ├── summarizer.py      # Resumen (extractive / local / openai)
 ├── config.py          # Configuración por variables de entorno
