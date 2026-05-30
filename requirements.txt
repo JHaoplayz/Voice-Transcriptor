@@ -1,0 +1,14 @@
+# Transcripción local con Whisper optimizado para CPU (ideal para Ryzen)
+faster-whisper>=1.0.0
+
+# Vigilancia de la carpeta /audios para detectar nuevos archivos
+watchdog>=4.0.0
+
+# Resumen local ligero (opcional, ver SUMMARY_BACKEND=local en config)
+# Se instala bajo demanda; descomenta si quieres el resumidor local:
+# transformers>=4.40.0
+# torch>=2.2.0
+
+# Resumen vía API de OpenAI (opcional, ver SUMMARY_BACKEND=openai)
+# Se instala bajo demanda; descomenta si quieres usar la API:
+# openai>=1.30.0

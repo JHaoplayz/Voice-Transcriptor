@@ -1,0 +1,23 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Archivos de audio de entrada (no los versionamos)
+audios/*.mp3
+audios/*.wav
+
+# Resultados generados
+transcripciones/
+
+# Modelos descargados de Hugging Face / faster-whisper
+*.bin
+.cache/
+
+# Sistema
+.DS_Store
